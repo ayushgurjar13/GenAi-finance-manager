@@ -1,0 +1,293 @@
+{
+  "total_events": 34,
+  "saved_at": "2025-11-19T10:28:29.182287",
+  "events": [
+    {
+      "event_name": "on_chat_message",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "user_id": "user123",
+        "message": "What are my expenses?"
+      }
+    },
+    {
+      "event_name": "on_chat_response",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "model": "gemini",
+        "response": "Here are your expenses..."
+      }
+    },
+    {
+      "event_name": "on_task_start",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "agent_name": "Categorizer",
+        "task_description": "Categorizing transactions"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "agent_name": "Categorizer",
+        "duration": 2.5,
+        "output_preview": "Categorized 50 transactions"
+      }
+    },
+    {
+      "event_name": "on_a2a_request",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "agent_name": "Budgeter",
+        "endpoint": "categorizer/data",
+        "payload_preview": "Request category data"
+      }
+    },
+    {
+      "event_name": "on_a2a_response",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "agent_name": "Categorizer",
+        "status_code": 200,
+        "response_preview": "Categories: groceries, transport..."
+      }
+    },
+    {
+      "event_name": "on_analysis_start",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "num_transactions": 50
+      }
+    },
+    {
+      "event_name": "on_analysis_complete",
+      "timestamp": "2025-11-18T15:59:34.154535",
+      "data": {
+        "duration": 5.3,
+        "a2a_coordination": true
+      }
+    },
+    {
+      "event_name": "on_task_start",
+      "timestamp": "2025-11-18T16:04:51.541482",
+      "data": {
+        "agent_name": "Finance Crew",
+        "task_description": "Running multi-agent financial analysis"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-18T16:05:08.615447",
+      "data": {
+        "agent_name": "Categorizer Agent",
+        "duration": null,
+        "output_preview": "```json\n[\n  {\n    \"description\": \"SALARY - HUSBAND (IT)\",\n    \"amount\": 75000.0,\n    \"category\": \"Income\"\n  },\n  {\n    \"description\": \"SALARY - WIFE (BANKING)\",\n    \"amount\": 45000.0,\n    \"category\": "
+      }
+    },
+    {
+      "event_name": "on_task_start",
+      "timestamp": "2025-11-19T08:12:27.917660",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "task_description": "Multi-agent financial analysis with A2A protocol"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T08:12:45.766321",
+      "data": {
+        "agent_name": "Categorizer Agent",
+        "duration": null,
+        "output_preview": "```json\n[\n  {\n    \"description\": \"SALARY - HUSBAND (IT)\",\n    \"amount\": 75000.0,\n    \"category\": \"Income\"\n  },\n  {\n    \"description\": \"SALARY - WIFE (BANKING)\",\n    \"amount\": 45000.0,\n    \"category\": "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T08:13:03.408189",
+      "data": {
+        "agent_name": "Budgeter Agent",
+        "duration": null,
+        "output_preview": "```\n| Category        | Current Spend (₹) | Recommended Limit (₹) | Notes                                                                                                                               "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T08:13:17.988996",
+      "data": {
+        "agent_name": "Advisor Agent",
+        "duration": null,
+        "output_preview": "```markdown\n## Personal Finance Report\n\n**Spending Insights Summary:**\n\nYour total monthly income is ₹120,000. A significant portion of your expenses goes towards home loan EMI and investments. While "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T08:13:18.022670",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "duration": 54.43734788894653,
+        "output_preview": "```markdown\n## Personal Finance Report\n\n**Spending Insights Summary:**\n\nYour total monthly income is ₹120,000. A significant portion of your expenses goes towards home loan EMI and investments. While "
+      }
+    },
+    {
+      "event_name": "on_analysis_complete",
+      "timestamp": "2025-11-19T08:13:18.030468",
+      "data": {
+        "duration": 54.43734788894653,
+        "a2a_coordination": false
+      }
+    },
+    {
+      "event_name": "on_chat_message",
+      "timestamp": "2025-11-19T08:13:52.460072",
+      "data": {
+        "user_id": "20251119_081121",
+        "message": "ppf"
+      }
+    },
+    {
+      "event_name": "on_session_save",
+      "timestamp": "2025-11-19T08:13:52.469620",
+      "data": {
+        "session_id": "20251119_081121",
+        "message_count": 1
+      }
+    },
+    {
+      "event_name": "on_chat_response",
+      "timestamp": "2025-11-19T08:13:59.259431",
+      "data": {
+        "model": "gemini-2.0-flash",
+        "response": "Namaste! It's great to see you're taking a close look at your finances. Your monthly income of ₹120,000 is a good starting point for building a secure financial future. Let's dive into your PPF (Public Provident Fund) and how you can optimize it, especially given your existing contribution of ₹5,000 per month.\n\n**PPF: Your Long-Term Savings Friend**\n\nThink of your PPF as a steady, reliable friend who's there for you in the long run. It's a government-backed scheme, so it's super safe, and the in"
+      }
+    },
+    {
+      "event_name": "on_task_start",
+      "timestamp": "2025-11-19T09:54:36.966890",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "task_description": "Multi-agent financial analysis with A2A protocol"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T09:54:51.891347",
+      "data": {
+        "agent_name": "Categorizer Agent",
+        "duration": null,
+        "output_preview": "[\n  {\n    \"description\": \"SALARY - HUSBAND (IT)\",\n    \"amount\": 75000.0,\n    \"category\": \"Income\"\n  },\n  {\n    \"description\": \"SALARY - WIFE (BANKING)\",\n    \"amount\": 45000.0,\n    \"category\": \"Income\""
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T09:54:59.483227",
+      "data": {
+        "agent_name": "Budgeter Agent",
+        "duration": null,
+        "output_preview": "```\n| Category          | Current Spend (₹) | Recommended Limit (₹) | Notes                                                                                                                             "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T09:55:14.306706",
+      "data": {
+        "agent_name": "Advisor Agent",
+        "duration": null,
+        "output_preview": "```markdown\n# Personal Finance Report\n\n## Spending Insights\n\nYour combined income is ₹120,000 per month, and your current spending habits indicate a strong focus on investments which is commendable. H"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T09:55:14.355637",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "duration": 41.81559348106384,
+        "output_preview": "```markdown\n# Personal Finance Report\n\n## Spending Insights\n\nYour combined income is ₹120,000 per month, and your current spending habits indicate a strong focus on investments which is commendable. H"
+      }
+    },
+    {
+      "event_name": "on_analysis_complete",
+      "timestamp": "2025-11-19T09:55:14.362874",
+      "data": {
+        "duration": 41.81559348106384,
+        "a2a_coordination": false
+      }
+    },
+    {
+      "event_name": "on_task_start",
+      "timestamp": "2025-11-19T10:18:08.169140",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "task_description": "Multi-agent financial analysis with A2A protocol"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T10:18:23.000419",
+      "data": {
+        "agent_name": "Categorizer Agent",
+        "duration": null,
+        "output_preview": "```json\n[\n  {\"description\": \"SALARY - HUSBAND (IT)\", \"amount\": 75000.0, \"category\": \"Income\"},\n  {\"description\": \"SALARY - WIFE (BANKING)\", \"amount\": 45000.0, \"category\": \"Income\"},\n  {\"description\": "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T10:18:32.329943",
+      "data": {
+        "agent_name": "Budgeter Agent",
+        "duration": null,
+        "output_preview": "```\n| Category          | Current Spend (₹) | Recommended Limit (₹) | Notes                                                                                                                             "
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T10:18:47.367189",
+      "data": {
+        "agent_name": "Advisor Agent",
+        "duration": null,
+        "output_preview": "```markdown\n# Personal Finance Report\n\n## Spending Insights\n\nYour total income is ₹120,000. A significant portion is allocated to home loan EMI and investments. Reviewing discretionary spending on foo"
+      }
+    },
+    {
+      "event_name": "on_task_complete",
+      "timestamp": "2025-11-19T10:18:47.432584",
+      "data": {
+        "agent_name": "Finance Crew with A2A",
+        "duration": 43.32848000526428,
+        "output_preview": "```markdown\n# Personal Finance Report\n\n## Spending Insights\n\nYour total income is ₹120,000. A significant portion is allocated to home loan EMI and investments. Reviewing discretionary spending on foo"
+      }
+    },
+    {
+      "event_name": "on_analysis_complete",
+      "timestamp": "2025-11-19T10:18:47.446652",
+      "data": {
+        "duration": 43.32848000526428,
+        "a2a_coordination": false
+      }
+    },
+    {
+      "event_name": "on_chat_message",
+      "timestamp": "2025-11-19T10:28:20.754800",
+      "data": {
+        "user_id": "20251119_095130",
+        "message": "i want to know more about ppf"
+      }
+    },
+    {
+      "event_name": "on_session_save",
+      "timestamp": "2025-11-19T10:28:20.765557",
+      "data": {
+        "session_id": "20251119_095130",
+        "message_count": 1
+      }
+    },
+    {
+      "event_name": "on_chat_response",
+      "timestamp": "2025-11-19T10:28:29.171776",
+      "data": {
+        "model": "gemini-2.0-flash",
+        "response": "Namaste! So, you want to learn more about the Public Provident Fund (PPF)? Excellent choice! It's a cornerstone of many Indian's financial planning, and for good reason. Think of it as your trusty, long-term savings friend. Let's break it down in a way that's easy to understand.\n\n**What Exactly is PPF?**\n\nThe Public Provident Fund (PPF) is a long-term, government-backed savings scheme. It's designed to encourage people to save for their retirement or other long-term goals. It's a 'EEE' scheme – "
+      }
+    }
+  ]
+}

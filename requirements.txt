@@ -1,0 +1,14 @@
+crewai[a2a]
+a2a-sdk
+google-generativeai
+google-genai
+python-dotenv
+pandas
+chromadb
+sentence-transformers
+click
+streamlit
+plotly
+pydantic
+pydantic-settings
+flask

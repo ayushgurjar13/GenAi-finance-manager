@@ -1,0 +1,9 @@
+event_name,timestamp,a2a_coordination,agent_name,duration,endpoint,message,model,num_transactions,output_preview,payload_preview,response,response_preview,status_code,task_description,user_id
+on_chat_message,2025-11-18T15:59:34.154535,,,,,What are my expenses?,,,,,,,,,user123
+on_chat_response,2025-11-18T15:59:34.154535,,,,,,gemini,,,,Here are your expenses...,,,,
+on_task_start,2025-11-18T15:59:34.154535,,Categorizer,,,,,,,,,,,Categorizing transactions,
+on_task_complete,2025-11-18T15:59:34.154535,,Categorizer,2.5,,,,,Categorized 50 transactions,,,,,,
+on_a2a_request,2025-11-18T15:59:34.154535,,Budgeter,,categorizer/data,,,,,Request category data,,,,,
+on_a2a_response,2025-11-18T15:59:34.154535,,Categorizer,,,,,,,,,"Categories: groceries, transport...",200,,
+on_analysis_start,2025-11-18T15:59:34.154535,,,,,,,50,,,,,,,
+on_analysis_complete,2025-11-18T15:59:34.154535,True,,5.3,,,,,,,,,,,

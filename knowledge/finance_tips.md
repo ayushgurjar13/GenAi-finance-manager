@@ -1,0 +1,10 @@
+- Build emergency fund: 6 months of expenses (due to job volatility).
+- Use Section 80C: Maximize ₹1.5L tax-saving investments (PPF, ELSS, LIC).
+- Avoid high-interest credit card debt (36%+ p.a.).
+- Invest early via SIPs in mutual funds (Nifty 50 index funds).
+- Track UPI spends—they add up fast!
+- Use cashback apps (PhonePe, Amazon Pay) wisely.
+- Budget for festivals: Diwali, Eid, weddings.
+- Health insurance: Minimum ₹10L cover for family.
+- Rent vs. EMI: In metros, renting often better than forced home loan.
+- Automate savings: Set up auto-debit to FD or mutual fund.

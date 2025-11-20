@@ -1,0 +1,22 @@
+{
+  "session_id": "20251115_182405",
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "hello",
+      "timestamp": "2025-11-15T18:25:54.498466"
+    },
+    {
+      "role": "assistant",
+      "content": "Namaste! \ud83d\udc4b  How can I help you with your financial planning today?  Are you looking for advice on investments, saving for a specific goal (like buying a home or retirement), or just general tips on managing your money better?  Tell me a bit about your situation and I'll do my best to provide some helpful advice, keeping the Indian context in mind, of course!\n",
+      "timestamp": "2025-11-15T18:25:56.276588"
+    },
+    {
+      "role": "user",
+      "content": "i want to invest in nifty 50 tell me more",
+      "timestamp": "2025-11-15T18:26:25.474246"
+    }
+  ],
+  "created_at": "2025-11-15T18:24:05.133479",
+  "last_updated": "2025-11-15T18:26:44.273816"
+}

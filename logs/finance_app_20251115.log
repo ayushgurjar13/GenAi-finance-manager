@@ -1,0 +1,555 @@
+2025-11-15 17:48:46 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5', name='transactions.csv', type='text/csv', size=1233, _file_urls=file_id: "b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+upload_url: "/_stcore/upload_file/cc03a736-6282-4195-8354-e4be32237e97/b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+delete_url: "/_stcore/upload_file/cc03a736-6282-4195-8354-e4be32237e97/b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+)
+2025-11-15 17:49:14 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5', name='transactions.csv', type='text/csv', size=1233, _file_urls=file_id: "b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+upload_url: "/_stcore/upload_file/cc03a736-6282-4195-8354-e4be32237e97/b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+delete_url: "/_stcore/upload_file/cc03a736-6282-4195-8354-e4be32237e97/b5f68cc2-8dbb-492a-aa5f-b2e732aa5fd5"
+)
+2025-11-15 17:49:14 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 17:49:15 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-11-15 17:49:16 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 429 Too Many Requests"
+2025-11-15 17:49:17 - __main__ - ERROR - Error during analysis: litellm.RateLimitError: litellm.RateLimitError: VertexAIException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp\nPlease retry in 43.428560841s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash-exp"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash-exp"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "43s"
+      }
+    ]
+  }
+}
+
+2025-11-15 17:51:43 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 17:51:52 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 17:51:52 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 17:58:29 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 17:58:38 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 17:58:38 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 18:00:36 - __main__ - ERROR - Error loading transactions: time data "13-05-2024" doesn't match format "%m-%d-%Y", at position 13. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 18:10:05 - __main__ - INFO - Loaded 30 transactions from UploadedFile(file_id='bc56ef4d-b544-49bd-8eb3-f4d0d03fb699', name='transactions.csv', type='text/csv', size=1159, _file_urls=file_id: "bc56ef4d-b544-49bd-8eb3-f4d0d03fb699"
+upload_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/bc56ef4d-b544-49bd-8eb3-f4d0d03fb699"
+delete_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/bc56ef4d-b544-49bd-8eb3-f4d0d03fb699"
+)
+2025-11-15 18:10:40 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='e43158d8-c9a2-4f29-be45-3604e04b2184', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "e43158d8-c9a2-4f29-be45-3604e04b2184"
+upload_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/e43158d8-c9a2-4f29-be45-3604e04b2184"
+delete_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/e43158d8-c9a2-4f29-be45-3604e04b2184"
+)
+2025-11-15 18:10:53 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='e43158d8-c9a2-4f29-be45-3604e04b2184', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "e43158d8-c9a2-4f29-be45-3604e04b2184"
+upload_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/e43158d8-c9a2-4f29-be45-3604e04b2184"
+delete_url: "/_stcore/upload_file/9592f3e4-2f90-49c2-a26d-6fa1810dff6a/e43158d8-c9a2-4f29-be45-3604e04b2184"
+)
+2025-11-15 18:10:53 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:10:53 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-11-15 18:10:53 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 429 Too Many Requests"
+2025-11-15 18:10:54 - __main__ - ERROR - Error during analysis: litellm.RateLimitError: litellm.RateLimitError: VertexAIException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp\nPlease retry in 6.393100322s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash-exp",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash-exp"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "6s"
+      }
+    ]
+  }
+}
+
+2025-11-15 18:14:16 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+upload_url: "/_stcore/upload_file/ffea0f9c-9c51-446b-bf69-6a8063a2ef5f/3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+delete_url: "/_stcore/upload_file/ffea0f9c-9c51-446b-bf69-6a8063a2ef5f/3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+)
+2025-11-15 18:14:30 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+upload_url: "/_stcore/upload_file/ffea0f9c-9c51-446b-bf69-6a8063a2ef5f/3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+delete_url: "/_stcore/upload_file/ffea0f9c-9c51-446b-bf69-6a8063a2ef5f/3b20aeb1-32da-4ab3-8bf4-1f395e6aeb9e"
+)
+2025-11-15 18:14:30 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:14:30 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-11-15 18:14:31 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 429 Too Many Requests"
+2025-11-15 18:14:32 - __main__ - ERROR - Error during analysis: litellm.RateLimitError: litellm.RateLimitError: VertexAIException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp\nPlease retry in 28.404557106s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash-exp"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash-exp",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "28s"
+      }
+    ]
+  }
+}
+
+2025-11-15 18:24:36 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:24:55 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:24:55 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:24:55 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:25:01 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:25:01 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:25:01 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:25:09 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:25:09 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:25:09 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:25:10 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:25:10 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:25:11 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:25:18 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:25:18 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:25:18 - __main__ - INFO - Analysis completed successfully
+2025-11-15 18:25:18 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 18:25:54 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:25:54 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 18:25:56 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 18:25:56 - __main__ - INFO - Chat session saved: sessions\chat_session_20251115_182405.json
+2025-11-15 18:25:56 - __main__ - INFO - Chatbot interaction - User: hello...
+2025-11-15 18:25:59 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:26:25 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:26:25 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 18:26:25 - __main__ - ERROR - Chatbot error: Cannot send a request, as the client has been closed.
+2025-11-15 18:26:44 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:26:44 - __main__ - INFO - Chat session saved: sessions\chat_session_20251115_182405.json
+2025-11-15 18:27:11 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:27:11 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 18:27:11 - __main__ - ERROR - Chatbot error: Cannot send a request, as the client has been closed.
+2025-11-15 18:27:49 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:27:52 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:28:03 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='db5696f3-0467-4dc3-9f38-80b3c4626a02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "db5696f3-0467-4dc3-9f38-80b3c4626a02"
+upload_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+delete_url: "/_stcore/upload_file/ab02ee46-1b98-4818-b7ab-516df48a91f6/db5696f3-0467-4dc3-9f38-80b3c4626a02"
+)
+2025-11-15 18:28:04 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:28:04 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:28:05 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:28:05 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:28:05 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:28:09 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:28:09 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:28:09 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:28:13 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:28:13 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:28:14 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:28:22 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:28:22 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:28:22 - __main__ - INFO - Analysis completed successfully
+2025-11-15 18:28:22 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 18:35:05 - __main__ - INFO - Loaded 29 transactions from data\transactions.csv
+2025-11-15 18:35:24 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:35:24 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:35:27 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:35:27 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:35:27 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:35:33 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:35:33 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:35:33 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:35:38 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:35:38 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:35:38 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:35:40 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:35:40 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:35:41 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:35:51 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:35:51 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:35:51 - __main__ - INFO - Analysis completed successfully
+2025-11-15 18:35:51 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 18:36:23 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 18:36:31 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 18:36:31 - __main__ - INFO - Chat session saved: sessions\chat_session_20251115_183336.json
+2025-11-15 18:36:31 - __main__ - INFO - Chatbot interaction - User: i want to invest in ppf and lic...
+2025-11-15 18:36:58 - __main__ - INFO - Chat session saved: sessions\chat_session_20251115_183336.json
+2025-11-15 18:51:22 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='9bc4c409-45ea-4e72-9d2b-0da0a7733179', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+upload_url: "/_stcore/upload_file/88df736a-279e-4744-95ea-5017f723c3fa/9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+delete_url: "/_stcore/upload_file/88df736a-279e-4744-95ea-5017f723c3fa/9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+)
+2025-11-15 18:51:37 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='9bc4c409-45ea-4e72-9d2b-0da0a7733179', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+upload_url: "/_stcore/upload_file/88df736a-279e-4744-95ea-5017f723c3fa/9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+delete_url: "/_stcore/upload_file/88df736a-279e-4744-95ea-5017f723c3fa/9bc4c409-45ea-4e72-9d2b-0da0a7733179"
+)
+2025-11-15 18:51:37 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 18:51:37 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:51:39 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:51:39 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:51:40 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:51:52 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:51:52 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:51:52 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:51:56 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:51:56 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:51:56 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:51:58 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:51:58 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:51:58 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:52:00 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:52:00 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:52:00 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 18:52:09 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 18:52:09 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 18:52:09 - __main__ - INFO - Analysis completed successfully
+2025-11-15 18:52:09 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 19:00:28 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='66afbc93-501c-4f55-aad4-31514db52c72', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "66afbc93-501c-4f55-aad4-31514db52c72"
+upload_url: "/_stcore/upload_file/470457e9-ce40-47fe-95e6-86d29940f0b6/66afbc93-501c-4f55-aad4-31514db52c72"
+delete_url: "/_stcore/upload_file/470457e9-ce40-47fe-95e6-86d29940f0b6/66afbc93-501c-4f55-aad4-31514db52c72"
+)
+2025-11-15 19:00:46 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='66afbc93-501c-4f55-aad4-31514db52c72', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "66afbc93-501c-4f55-aad4-31514db52c72"
+upload_url: "/_stcore/upload_file/470457e9-ce40-47fe-95e6-86d29940f0b6/66afbc93-501c-4f55-aad4-31514db52c72"
+delete_url: "/_stcore/upload_file/470457e9-ce40-47fe-95e6-86d29940f0b6/66afbc93-501c-4f55-aad4-31514db52c72"
+)
+2025-11-15 19:00:46 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 19:00:47 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-15 19:00:47 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 19:00:59 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 19:00:59 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 19:00:59 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 19:01:05 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 19:01:05 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 19:01:05 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 19:01:07 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 19:01:07 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 19:01:07 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 19:01:16 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 19:01:16 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 19:01:16 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 19:01:22 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 19:01:22 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 19:01:26 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 19:01:26 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 19:01:32 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 19:01:32 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 19:01:40 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 19:01:40 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-15 19:01:40 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 23:12:33 - __main__ - INFO - Loaded 66 transactions from UploadedFile(file_id='1132fcc5-6f8d-43bd-afcc-26263686418d', name='transactions_freelancer_dec_jan.csv', type='text/csv', size=2668, _file_urls=file_id: "1132fcc5-6f8d-43bd-afcc-26263686418d"
+upload_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+delete_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+)
+2025-11-15 23:12:33 - __main__ - INFO - Loaded 66 transactions from UploadedFile(file_id='1132fcc5-6f8d-43bd-afcc-26263686418d', name='transactions_freelancer_dec_jan.csv', type='text/csv', size=2668, _file_urls=file_id: "1132fcc5-6f8d-43bd-afcc-26263686418d"
+upload_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+delete_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+)
+2025-11-15 23:12:33 - __main__ - INFO - Loaded 66 transactions from UploadedFile(file_id='1132fcc5-6f8d-43bd-afcc-26263686418d', name='transactions_freelancer_dec_jan.csv', type='text/csv', size=2668, _file_urls=file_id: "1132fcc5-6f8d-43bd-afcc-26263686418d"
+upload_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+delete_url: "/_stcore/upload_file/1fbc4430-6ab7-4f05-b0a9-17b7dce6fa49/1132fcc5-6f8d-43bd-afcc-26263686418d"
+)
+2025-11-15 23:13:13 - __main__ - INFO - Loaded 66 transactions from UploadedFile(file_id='b187196c-62b9-4734-a8ad-8358b231aba8', name='transactions_freelancer_dec_jan.csv', type='text/csv', size=2668, _file_urls=file_id: "b187196c-62b9-4734-a8ad-8358b231aba8"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/b187196c-62b9-4734-a8ad-8358b231aba8"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/b187196c-62b9-4734-a8ad-8358b231aba8"
+)
+2025-11-15 23:13:24 - __main__ - ERROR - Error loading transactions: time data "06-11" doesn't match format "%m-%d-%Y", at position 12. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-15 23:13:38 - __main__ - INFO - Loaded 95 transactions from UploadedFile(file_id='0d332355-9fc6-44f6-8632-182e98e347dc', name='transactions_sep_nov_2024.csv', type='text/csv', size=3913, _file_urls=file_id: "0d332355-9fc6-44f6-8632-182e98e347dc"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0d332355-9fc6-44f6-8632-182e98e347dc"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0d332355-9fc6-44f6-8632-182e98e347dc"
+)
+2025-11-15 23:14:11 - __main__ - INFO - Loaded 95 transactions from UploadedFile(file_id='0d332355-9fc6-44f6-8632-182e98e347dc', name='transactions_sep_nov_2024.csv', type='text/csv', size=3913, _file_urls=file_id: "0d332355-9fc6-44f6-8632-182e98e347dc"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0d332355-9fc6-44f6-8632-182e98e347dc"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0d332355-9fc6-44f6-8632-182e98e347dc"
+)
+2025-11-15 23:14:11 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 23:14:11 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-15 23:14:11 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:14:14 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:14:14 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:14:14 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:14:54 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:14:54 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:14:54 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:15:19 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:15:19 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:15:19 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:15:20 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:15:20 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:15:21 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:15:30 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:15:30 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:15:31 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:15:37 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:15:37 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:15:44 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:15:44 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:15:50 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:15:50 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:15:58 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:15:58 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-15 23:15:58 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 23:19:41 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='0510888c-bed8-4fa0-b5b4-7227f9b7380e', name='transactions_jan_2024.csv', type='text/csv', size=1238, _file_urls=file_id: "0510888c-bed8-4fa0-b5b4-7227f9b7380e"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0510888c-bed8-4fa0-b5b4-7227f9b7380e"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/0510888c-bed8-4fa0-b5b4-7227f9b7380e"
+)
+2025-11-15 23:19:51 - __main__ - INFO - Loaded 33 transactions from UploadedFile(file_id='282da1a5-cd27-423c-8114-38a988762c13', name='transactions_oct_2024.csv', type='text/csv', size=1376, _file_urls=file_id: "282da1a5-cd27-423c-8114-38a988762c13"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/282da1a5-cd27-423c-8114-38a988762c13"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/282da1a5-cd27-423c-8114-38a988762c13"
+)
+2025-11-15 23:19:59 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='f966af19-c57c-4c47-a375-e74680b69173', name='transactions_sep_2024.csv', type='text/csv', size=1273, _file_urls=file_id: "f966af19-c57c-4c47-a375-e74680b69173"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/f966af19-c57c-4c47-a375-e74680b69173"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/f966af19-c57c-4c47-a375-e74680b69173"
+)
+2025-11-15 23:20:06 - __main__ - INFO - Loaded 30 transactions from UploadedFile(file_id='2fc553a2-b3c1-4822-807e-4c8e04e7449a', name='transactions_feb_2024.csv', type='text/csv', size=1167, _file_urls=file_id: "2fc553a2-b3c1-4822-807e-4c8e04e7449a"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/2fc553a2-b3c1-4822-807e-4c8e04e7449a"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/2fc553a2-b3c1-4822-807e-4c8e04e7449a"
+)
+2025-11-15 23:20:14 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='68d5086a-dd54-4891-ae3b-3e1d72b6488e', name='transactions_jan_2024.csv', type='text/csv', size=1238, _file_urls=file_id: "68d5086a-dd54-4891-ae3b-3e1d72b6488e"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/68d5086a-dd54-4891-ae3b-3e1d72b6488e"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/68d5086a-dd54-4891-ae3b-3e1d72b6488e"
+)
+2025-11-15 23:20:20 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='6d18e883-e04e-44be-857d-a95839693749', name='transactions_jun_2024.csv', type='text/csv', size=1251, _file_urls=file_id: "6d18e883-e04e-44be-857d-a95839693749"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/6d18e883-e04e-44be-857d-a95839693749"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/6d18e883-e04e-44be-857d-a95839693749"
+)
+2025-11-15 23:21:58 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='4185bd3d-29c1-4d32-83bf-5a1d454c2d91', name='transactions_oct_2024.csv', type='text/csv', size=1284, _file_urls=file_id: "4185bd3d-29c1-4d32-83bf-5a1d454c2d91"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/4185bd3d-29c1-4d32-83bf-5a1d454c2d91"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/4185bd3d-29c1-4d32-83bf-5a1d454c2d91"
+)
+2025-11-15 23:22:29 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='093268ac-b399-4ebd-8462-27ad99104187', name='transactions_oct_2024.csv', type='text/csv', size=1285, _file_urls=file_id: "093268ac-b399-4ebd-8462-27ad99104187"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/093268ac-b399-4ebd-8462-27ad99104187"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/093268ac-b399-4ebd-8462-27ad99104187"
+)
+2025-11-15 23:22:35 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='b7042f5f-68d8-4b76-b9b0-ca759920b06c', name='transactions_jun_2024.csv', type='text/csv', size=1251, _file_urls=file_id: "b7042f5f-68d8-4b76-b9b0-ca759920b06c"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/b7042f5f-68d8-4b76-b9b0-ca759920b06c"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/b7042f5f-68d8-4b76-b9b0-ca759920b06c"
+)
+2025-11-15 23:22:43 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='d28445d7-1af8-4f09-84d3-42ebcf857acf', name='transactions_jan_2024.csv', type='text/csv', size=1238, _file_urls=file_id: "d28445d7-1af8-4f09-84d3-42ebcf857acf"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/d28445d7-1af8-4f09-84d3-42ebcf857acf"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/d28445d7-1af8-4f09-84d3-42ebcf857acf"
+)
+2025-11-15 23:22:51 - __main__ - INFO - Loaded 32 transactions from UploadedFile(file_id='d28445d7-1af8-4f09-84d3-42ebcf857acf', name='transactions_jan_2024.csv', type='text/csv', size=1238, _file_urls=file_id: "d28445d7-1af8-4f09-84d3-42ebcf857acf"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/d28445d7-1af8-4f09-84d3-42ebcf857acf"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/d28445d7-1af8-4f09-84d3-42ebcf857acf"
+)
+2025-11-15 23:22:51 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 23:22:51 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-15 23:22:52 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:23:34 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:23:34 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:23:34 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:23:53 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:23:53 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:23:53 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:23:55 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:23:55 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:23:55 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:23:57 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:23:57 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:23:57 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:24:01 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:24:01 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:24:06 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:24:06 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:24:11 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:24:11 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:24:19 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:24:19 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-15 23:24:19 - __main__ - INFO - Financial analysis completed and saved
+2025-11-15 23:25:24 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='03fd24d8-2263-4005-991e-e7244b3df665', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "03fd24d8-2263-4005-991e-e7244b3df665"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/03fd24d8-2263-4005-991e-e7244b3df665"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/03fd24d8-2263-4005-991e-e7244b3df665"
+)
+2025-11-15 23:25:31 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='03fd24d8-2263-4005-991e-e7244b3df665', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "03fd24d8-2263-4005-991e-e7244b3df665"
+upload_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/03fd24d8-2263-4005-991e-e7244b3df665"
+delete_url: "/_stcore/upload_file/d1f6b5c3-6116-43f7-9733-a0db91f57571/03fd24d8-2263-4005-991e-e7244b3df665"
+)
+2025-11-15 23:25:31 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-15 23:25:31 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-15 23:25:31 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:26:03 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:26:03 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:26:03 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:26:08 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:26:08 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:26:08 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:26:11 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:26:11 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:26:11 - LiteLLM - INFO - 
+LiteLLM completion() model= gemini-2.0-flash; provider = gemini
+2025-11-15 23:26:19 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyDP3f8nYDeHi4RUW2qO3K128hbGP9H0KqQ "HTTP/1.1 200 OK"
+2025-11-15 23:26:19 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
+2025-11-15 23:26:19 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:26:26 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:26:26 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:26:34 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:26:34 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:26:42 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:26:42 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-15 23:26:52 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-15 23:26:52 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-15 23:26:52 - __main__ - INFO - Financial analysis completed and saved

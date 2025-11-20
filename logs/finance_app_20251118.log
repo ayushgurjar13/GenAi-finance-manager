@@ -1,0 +1,201 @@
+2025-11-18 15:33:48 - __main__ - INFO - Loaded 29 transactions from data\transactions.csv
+2025-11-18 15:34:15 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='74f617dc-60f9-4c6c-9c97-cf26026849eb', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "74f617dc-60f9-4c6c-9c97-cf26026849eb"
+upload_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/74f617dc-60f9-4c6c-9c97-cf26026849eb"
+delete_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/74f617dc-60f9-4c6c-9c97-cf26026849eb"
+)
+2025-11-18 15:35:08 - __main__ - ERROR - Error loading transactions: No columns to parse from file
+2025-11-18 15:35:20 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74', name='transactions_oct_2024.csv', type='text/csv', size=1285, _file_urls=file_id: "b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+upload_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+delete_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+)
+2025-11-18 15:35:55 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74', name='transactions_oct_2024.csv', type='text/csv', size=1285, _file_urls=file_id: "b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+upload_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+delete_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+)
+2025-11-18 15:35:56 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-18 15:35:56 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-18 15:35:57 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:35:57 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:00 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:00 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:02 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:02 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:04 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:04 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:05 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:06 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:36:06 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:19 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:20 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:36:20 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:22 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:23 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:36:33 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:36:33 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-18 15:36:33 - __main__ - INFO - Financial analysis completed and saved
+2025-11-18 15:38:06 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74', name='transactions_oct_2024.csv', type='text/csv', size=1285, _file_urls=file_id: "b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+upload_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+delete_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+)
+2025-11-18 15:38:06 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:38:16 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:38:16 - __main__ - INFO - Chat session saved: sessions\chat_session_20251118_153242.json
+2025-11-18 15:38:16 - __main__ - INFO - Chatbot interaction - User: tell me more about ppf account...
+2025-11-18 15:38:19 - __main__ - INFO - Loaded 31 transactions from UploadedFile(file_id='b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74', name='transactions_oct_2024.csv', type='text/csv', size=1285, _file_urls=file_id: "b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+upload_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+delete_url: "/_stcore/upload_file/91bd405b-85a1-4977-9559-1892fc83caa4/b2f5b572-22a1-4b17-a4a7-2d1fbccf0d74"
+)
+2025-11-18 15:51:08 - src.callbacks - INFO - ✅ Default callbacks registered
+2025-11-18 15:51:45 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='cbe21b47-fee7-471f-8c45-e4b5d63b77ff', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+upload_url: "/_stcore/upload_file/fcd7b555-c39e-43d2-91b8-252a2c499520/cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+delete_url: "/_stcore/upload_file/fcd7b555-c39e-43d2-91b8-252a2c499520/cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+)
+2025-11-18 15:52:03 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='cbe21b47-fee7-471f-8c45-e4b5d63b77ff', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+upload_url: "/_stcore/upload_file/fcd7b555-c39e-43d2-91b8-252a2c499520/cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+delete_url: "/_stcore/upload_file/fcd7b555-c39e-43d2-91b8-252a2c499520/cbe21b47-fee7-471f-8c45-e4b5d63b77ff"
+)
+2025-11-18 15:52:03 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-18 15:52:03 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-18 15:52:03 - src.callbacks - INFO - 🚀 Task started: Finance Crew - Running multi-agent financial analysis...
+2025-11-18 15:52:04 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:52:04 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:52:07 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:52:07 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:52:15 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:52:15 - src.callbacks - INFO - ✅ Task completed: Categorizer Agent
+2025-11-18 15:52:15 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:52:15 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:52:22 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:52:22 - src.callbacks - INFO - ✅ Task completed: Budgeter Agent
+2025-11-18 15:52:23 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 15:52:23 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:52:24 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:52:25 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 15:52:35 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 15:52:35 - src.callbacks - INFO - ✅ Task completed: Advisor Agent
+2025-11-18 15:52:35 - src.callbacks - INFO - 📤 A2A request to /a2a/chat from Categorizer Agent
+2025-11-18 15:52:35 - src.callbacks - ERROR - 🚨 Error in ADK Coordination: 'LlmAgent' object has no attribute 'send_message'
+2025-11-18 15:52:35 - src.callbacks - INFO - ✅ Task completed: Finance Crew (32.31s)
+2025-11-18 15:52:35 - src.callbacks - INFO - 🎉 Analysis completed in 32.31s
+2025-11-18 15:52:35 - src.callbacks - INFO - ℹ️ Analysis completed without A2A coordination
+2025-11-18 15:52:35 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-18 15:52:35 - __main__ - INFO - Financial analysis completed and saved
+2025-11-18 16:04:05 - src.callback_storage - INFO - 📂 Loaded 8 existing callback events
+2025-11-18 16:04:05 - src.callbacks - INFO - ✅ Default callbacks registered
+2025-11-18 16:04:37 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='50988c88-8fc0-45de-972f-069c55bbdd02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "50988c88-8fc0-45de-972f-069c55bbdd02"
+upload_url: "/_stcore/upload_file/4ca9aac3-0e0a-477d-a696-6bacc239e38e/50988c88-8fc0-45de-972f-069c55bbdd02"
+delete_url: "/_stcore/upload_file/4ca9aac3-0e0a-477d-a696-6bacc239e38e/50988c88-8fc0-45de-972f-069c55bbdd02"
+)
+2025-11-18 16:04:51 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='50988c88-8fc0-45de-972f-069c55bbdd02', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "50988c88-8fc0-45de-972f-069c55bbdd02"
+upload_url: "/_stcore/upload_file/4ca9aac3-0e0a-477d-a696-6bacc239e38e/50988c88-8fc0-45de-972f-069c55bbdd02"
+delete_url: "/_stcore/upload_file/4ca9aac3-0e0a-477d-a696-6bacc239e38e/50988c88-8fc0-45de-972f-069c55bbdd02"
+)
+2025-11-18 16:04:51 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-18 16:04:51 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-18 16:04:51 - src.callbacks - INFO - 🚀 Task started: Finance Crew - Running multi-agent financial analysis...
+2025-11-18 16:04:52 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:04:52 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:05:08 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:05:08 - src.callbacks - INFO - ✅ Task completed: Categorizer Agent
+2025-11-18 16:05:08 - src.callback_storage - INFO - 💾 Saved 10 callback events to callbacks\callback_events.json
+2025-11-18 16:05:09 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:05:09 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:05:16 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:05:16 - src.callbacks - INFO - ✅ Task completed: Budgeter Agent
+2025-11-18 16:05:17 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:05:17 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:05:19 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:05:19 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:05:21 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:05:21 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:05:29 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:05:29 - src.callbacks - INFO - ✅ Task completed: Advisor Agent
+2025-11-18 16:05:30 - src.callbacks - INFO - 📤 A2A request to /a2a/chat from Categorizer Agent
+2025-11-18 16:05:30 - src.callbacks - ERROR - 🚨 Error in ADK Coordination: 'LlmAgent' object has no attribute 'send_message'
+2025-11-18 16:05:30 - src.callbacks - INFO - ✅ Task completed: Finance Crew (38.47s)
+2025-11-18 16:05:30 - src.callbacks - INFO - 🎉 Analysis completed in 38.47s
+2025-11-18 16:05:30 - src.callbacks - INFO - ℹ️ Analysis completed without A2A coordination
+2025-11-18 16:08:25 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='f2a548e6-cbde-47d2-8c58-780c4d6874eb', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+upload_url: "/_stcore/upload_file/f922fab9-9b01-413f-977e-7bd482cc784c/f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+delete_url: "/_stcore/upload_file/f922fab9-9b01-413f-977e-7bd482cc784c/f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+)
+2025-11-18 16:09:09 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='f2a548e6-cbde-47d2-8c58-780c4d6874eb', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+upload_url: "/_stcore/upload_file/f922fab9-9b01-413f-977e-7bd482cc784c/f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+delete_url: "/_stcore/upload_file/f922fab9-9b01-413f-977e-7bd482cc784c/f2a548e6-cbde-47d2-8c58-780c4d6874eb"
+)
+2025-11-18 16:09:10 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-18 16:09:10 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-18 16:09:10 - src.callbacks - INFO - 🚀 Task started: Finance Crew - Running multi-agent financial analysis...
+2025-11-18 16:09:11 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:09:11 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:09:13 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:09:13 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:09:21 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:09:21 - src.callbacks - INFO - ✅ Task completed: Categorizer Agent
+2025-11-18 16:09:22 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:09:22 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:09:38 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:09:38 - src.callbacks - INFO - ✅ Task completed: Budgeter Agent
+2025-11-18 16:09:39 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:09:39 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:09:41 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:09:41 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:09:50 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:09:50 - src.callbacks - INFO - ✅ Task completed: Advisor Agent
+2025-11-18 16:09:50 - src.callbacks - INFO - 📤 A2A request to /a2a/chat from Categorizer Agent
+2025-11-18 16:09:50 - src.callbacks - ERROR - 🚨 Error in ADK Coordination: 'LlmAgent' object has no attribute 'send_message'
+2025-11-18 16:09:50 - src.callbacks - INFO - ✅ Task completed: Finance Crew (40.31s)
+2025-11-18 16:09:50 - src.callbacks - INFO - 🎉 Analysis completed in 40.31s
+2025-11-18 16:09:50 - src.callbacks - INFO - ℹ️ Analysis completed without A2A coordination
+2025-11-18 16:09:50 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-18 16:09:50 - __main__ - INFO - Financial analysis completed and saved
+2025-11-18 16:35:44 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='3beba43d-1a17-4ced-baf6-2b54aab67f4b', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+upload_url: "/_stcore/upload_file/8d0019e8-11cf-4a29-8bb8-e15d103d2780/3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+delete_url: "/_stcore/upload_file/8d0019e8-11cf-4a29-8bb8-e15d103d2780/3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+)
+2025-11-18 16:36:06 - __main__ - INFO - Loaded 29 transactions from UploadedFile(file_id='3beba43d-1a17-4ced-baf6-2b54aab67f4b', name='transactions.csv', type='text/csv', size=1116, _file_urls=file_id: "3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+upload_url: "/_stcore/upload_file/8d0019e8-11cf-4a29-8bb8-e15d103d2780/3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+delete_url: "/_stcore/upload_file/8d0019e8-11cf-4a29-8bb8-e15d103d2780/3beba43d-1a17-4ced-baf6-2b54aab67f4b"
+)
+2025-11-18 16:36:06 - __main__ - INFO - Starting transaction analysis with CrewAI agents
+2025-11-18 16:36:06 - __main__ - INFO - A2A communication enabled - using ADK Coordinator
+2025-11-18 16:36:09 - src.crew - INFO - ✅ A2A Server is running and healthy
+2025-11-18 16:36:11 - src.crew - INFO - ✅ A2A Agent card accessible
+2025-11-18 16:36:11 - src.crew - INFO - 🌐 A2A Protocol ENABLED - Agents can delegate to remote specialists
+2025-11-18 16:36:11 - src.callbacks - INFO - 🚀 Task started: Finance Crew with A2A - Multi-agent financial analysis with A2A protocol...
+2025-11-18 16:36:13 - src.crew - INFO - ✅ A2A Server is running and healthy
+2025-11-18 16:36:15 - src.crew - INFO - ✅ A2A Agent card accessible
+2025-11-18 16:36:15 - src.crew - INFO - ✅ A2A delegation instructions added to all tasks
+2025-11-18 16:36:15 - src.crew - INFO - ======================================================================
+2025-11-18 16:36:15 - src.crew - INFO - 🚀 STARTING CREWAI EXECUTION WITH A2A PROTOCOL
+2025-11-18 16:36:15 - src.crew - INFO - ======================================================================
+2025-11-18 16:36:15 - src.crew - INFO - A2A Server Status: ✅ Running
+2025-11-18 16:36:15 - src.crew - INFO - A2A Endpoints:
+2025-11-18 16:36:15 - src.crew - INFO -   📋 Agent Card: http://localhost:5001/.well-known/agent-card.json
+2025-11-18 16:36:15 - src.crew - INFO -   💬 Chat: http://localhost:5001/a2a/chat
+2025-11-18 16:36:15 - src.crew - INFO -   📝 Tasks: http://localhost:5001/a2a/tasks
+2025-11-18 16:36:15 - src.crew - INFO - ======================================================================
+2025-11-18 16:36:15 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:36:16 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:36:18 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:36:18 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:36:25 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:36:25 - src.callbacks - INFO - ✅ Task completed: Categorizer Agent
+2025-11-18 16:36:26 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:36:26 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:36:36 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:36:36 - src.callbacks - INFO - ✅ Task completed: Budgeter Agent
+2025-11-18 16:36:37 - httpx - INFO - HTTP Request: GET http://localhost:5001/.well-known/agent-card.json "HTTP/1.1 200 OK"
+2025-11-18 16:36:37 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:36:40 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:36:40 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-18 16:36:53 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-18 16:36:53 - src.callbacks - INFO - ✅ Task completed: Advisor Agent
+2025-11-18 16:36:53 - src.callbacks - INFO - ✅ Task completed: Finance Crew with A2A (46.66s)
+2025-11-18 16:36:53 - src.callbacks - INFO - 🎉 Analysis completed in 46.66s
+2025-11-18 16:36:53 - src.callbacks - INFO - ℹ️ Analysis completed without A2A coordination
+2025-11-18 16:36:53 - src.crew - INFO - ======================================================================
+2025-11-18 16:36:53 - src.crew - INFO - ✅ CREW EXECUTION COMPLETED in 46.66s
+2025-11-18 16:36:53 - src.crew - INFO - ======================================================================
+2025-11-18 16:36:53 - __main__ - INFO - Analysis with A2A coordination completed successfully
+2025-11-18 16:36:53 - __main__ - INFO - Financial analysis completed and saved
